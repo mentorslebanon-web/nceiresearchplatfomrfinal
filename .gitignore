@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+/data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+server/.admin-credential.json
+server/.platform-accounts.json
+server/.payment-requests.json
+server/.freelance-state.json
